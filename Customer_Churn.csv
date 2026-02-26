@@ -1,0 +1,16 @@
+Country,Gender,Age,Tenure,MonthlyCharges,ContractType,InternetService,Churn
+India,Male,25,12,500,Monthly,DSL,No
+USA,Female,40,24,700,OneYear,Fiber,No
+Germany,Male,35,6,650,Monthly,Fiber,Yes
+India,Female,28,8,400,Monthly,DSL,No
+USA,Male,50,36,900,TwoYear,Fiber,No
+Germany,Female,45,18,,OneYear,DSL,Yes
+India,Male,30,,550,Monthly,Fiber,Yes
+USA,Female,38,20,720,TwoYear,Fiber,No
+Germany,Male,29,10,480,Monthly,DSL,No
+India,Female,33,14,600,OneYear,Fiber,Yes
+USA,Male,60,48,1000,TwoYear,Fiber,No
+Germany,Female,41,22,750,OneYear,DSL,Yes
+India,Male,27,9,450,Monthly,DSL,No
+USA,Female,55,40,950,TwoYear,Fiber,No
+Germany,Male,32,16,620,Monthly,Fiber,Yes
