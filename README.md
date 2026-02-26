@@ -12,7 +12,7 @@ A Machine Learning web app that predicts whether a telecom customer is likely to
 ## 🚀 Live Demo
 
 🔗 **Try the app here:**  
-https://your-live-app-link.streamlit.app/
+[https://mlproject2bychinmay.streamlit.app/]
 
 ---
 
